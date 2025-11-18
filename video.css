@@ -1,0 +1,23 @@
+.thumbline{
+      width: 100%;
+   }
+    .grid{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        column-gap: 20px;
+        row-gap: 10px;
+    }
+    .box{
+        width: 100%;
+    }
+    .pro-text{
+        display: grid;
+        grid-template-columns: 50px 1fr;
+    }
+    .pro{
+        width: 40px;
+        border-radius: 150px;
+    }
+    .text{
+        margin-left: 5px;
+    }
